@@ -1,30 +1,20 @@
-## Google Gemini
-<div style="display: fleximportant;">
-  <div style="width: 30%; float:left;">
-    <img src="https://github.com/LuizFA/imersao_ai_aula_4/assets/14854861/407931a1-9b29-4baa-b5cc-97bb2c5a8f48" alt="Imagem do Gemini" width="300">
-  </div>
-  <div style="width: 70%; padding-left: 20px; ">
-    <p>
-      Este é um exemplo de texto que aparece ao lado de uma imagem. Você pode 
-      utilizar este modelo para apresentar informações visuais e textuais de 
-      forma conjunta na sua wiki do GitHub.
-    </p>
-    <p>
-      Sinta-se à vontade para customizar o texto e a imagem de acordo com 
-      as suas necessidades. Você também pode ajustar o tamanho da imagem utilizando o
-      atributo "width" dentro da tag "img".
-    </p>
-  </div>
-</div>
+Google Gemini |  Descrição                       |
+|---|---|
+<img src="https://github.com/LuizFA/imersao_ai_aula_4/assets/14854861/407931a1-9b29-4baa-b5cc-97bb2c5a8f48"/>|O Gemini é um modelo de linguagem de última geração desenvolvido pelo Google, com recursos que o tornam único e poderoso. Ele acessa e processa informações do mundo real através da Pesquisa Google, respondendo às suas perguntas de forma completa e informativa, mesmo que sejam abertas, desafiadoras ou estranhas. <br><br>Em constante aprendizado, o Gemini é atualizado com as últimas informações e dados, garantindo respostas precisas e relevantes. Além de responder perguntas, ele gera diferentes formatos de texto criativo, como poemas, código, scripts, peças musicais, e-mails, cartas e muito mais.<br><br>Personalizado, o Gemini se adapta ao seu estilo de comunicação e preferências, oferecendo interações personalizadas. Desenvolvido com rigorosos padrões de segurança e confiabilidade, ele protege suas informações e garante que suas interações sejam seguras.<br><br>[https://gemini.google.com/app](https://gemini.google.com/app)
 
-## Google AI Studio
+Google AI Studio|  Descrição                       |
+|---|---|
+<img src="https://github.com/LuizFA/imersao_ai_aula_4/assets/14854861/3290516a-7c61-4d15-86b9-5a5d5d4ff718"/>|O Google AI Studio é um ambiente de desenvolvimento integrado (IDE) baseado na web que permite a prototipagem rápida e fácil com modelos generativos. Imagine um espaço intuitivo onde você pode:<br><br>Experimentar modelos: Explore diversas opções de modelos generativos, testando suas capacidades e encontrando o ideal para suas necessidades.<br><br>Ajustar prompts: Personalize os prompts dos modelos, refinando-os para obter resultados mais precisos e relevantes ao seu contexto.<br><br>Gerar diferentes formatos: Crie diferentes formatos de texto criativo, como poemas, código, scripts, peças musicais, e-mails, cartas e muito mais, utilizando o poder dos modelos generativos.<br><br>Exportar código: Transforme seus protótipos em código real nas suas linguagens de programação preferidas, como Python ou JavaScript, permitindo a implementação prática de suas ideias.<br><br>Ajustar modelos (opcional): Utilize técnicas avançadas de ajuste para aprimorar o comportamento de um modelo específico, direcionando-o para uma tarefa ou domínio particular.<br><br>O Google AI Studio se destaca por sua simplicidade e acessibilidade, permitindo que qualquer pessoa, independentemente de conhecimentos técnicos prévios, possa explorar o potencial dos modelos generativos.<br><br>[https://aistudio.google.com/app/?hl=pt-br](https://aistudio.google.com/app/?hl=pt-br)
+
+Google Colab |  Descrição                       |
+|---|---|
+<img src="https://github.com/LuizFA/imersao_ai_aula_4/assets/14854861/cbfec949-f3a3-4c80-9942-10109780c080"/>|O Google Colab é uma plataforma gratuita baseada na nuvem que oferece um ambiente de notebook interativo para você executar código Python. Com ele, você pode analisar e visualizar dados usando bibliotecas populares como NumPy e Matplotlib, treinar modelos de machine learning com alto desempenho em GPUs e TPUs poderosos, colaborar em projetos com colegas em tempo real, tudo isso de forma gratuita e sem precisar instalar software ou hardware. Além disso, o Colab oferece tutoriais e exemplos prontos para você aprimorar suas habilidades em ciência de dados e machine learning. Explore o Google Colab e dê vida aos seus projetos de dados!<br><br>[https://colab.research.google.com/](https://colab.research.google.com/)
+
+Python |  Descrição                       |
+|---|---|
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1869px-Python-logo-notext.svg.png"/>|A Python é uma linguagem de programação de alto nível, interpretada, orientada a objetos e de tipagem dinâmica, criada por Guido van Rossum em 1991. Sua simplicidade, legibilidade e versatilidade a tornam uma das linguagens mais populares do mundo, utilizada em diversos campos, como:<br><br>Desenvolvimento Web: Criação de sites dinâmicos e backends robustos com frameworks como Django e Flask.<br><br>Ciência de Dados: Análise e visualização de dados, manipulação de grandes conjuntos de dados e construção de modelos de machine learning com bibliotecas como NumPy, Pandas, scikit-learn e TensorFlow.<br><br>Automação de Tarefas: Criação de scripts para automatizar tarefas repetitivas, otimizando o tempo e a produtividade.<br><br>Desenvolvimento de Software: Construção de aplicações desktop, web e mobile com diversas bibliotecas e ferramentas.<br><br>Inteligência Artificial: Implementação de algoritmos inteligentes e aprendizado de máquina para solucionar problemas complexos.
 
 
-## Google Colab
-
-
-## Python
-
-
-## Git
-
+GitHub|  Descrição                       |
+|---|---|
+<img src="https://enotas.com.br/blog/wp-content/uploads/2021/02/GitHub.jpg"/>|O GitHub se destaca como a plataforma ideal para o desenvolvimento colaborativo, oferecendo um lar seguro para seus projetos na nuvem e utilizando o Git, um poderoso sistema de controle de versão. Nele voce pode econtra ferramentas para o armazenamento e gerenciamento de codigo, para a colaboração eficaz e produtiva e uma comunidade ativa que compartilham conhecimentos atraves de diversos projetos.<br><br>[https://github.com/](https://github.com/)
