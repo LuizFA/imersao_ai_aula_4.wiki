@@ -7,7 +7,7 @@ Este wiki serve como um guia abrangente para o projeto ParentAI Care, fornecendo
 ## Sumário
 Sobre o ParentAI Care:
 * [Visão Geral do Projeto](https://github.com/LuizFA/imersao_ai_aula_4/wiki/Visao-Geral-do-Projeto)
-* [Recursos e Funcionalidades](https://aistudio.google.com/app/Recursos.md)
+* [Recursos e Funcionalidades](https://github.com/LuizFA/imersao_ai_aula_4/wiki/Recursos-e-Funcionalidades)
 * [Tecnologias Utilizadas](https://aistudio.google.com/app/Tecnologias.md)
 * [Roadmap de Desenvolvimento](https://aistudio.google.com/app/Roadmap.md)
 
