@@ -1,4 +1,4 @@
-# Bem-vindos ao ParentAI Care! 💖
+## Bem-vindos ao ParentAI Care! 💖
 
 Seja bem vindo a home page do projeto ParentAI Care, um aplicativo inovador que utiliza inteligência artificial para auxiliar mães e pais de primeira viagem na desafiadora jornada da paternidade.
 
@@ -6,7 +6,7 @@ Este wiki serve como um guia abrangente para o projeto ParentAI Care, fornecendo
 
 ## Sumário
 Sobre o ParentAI Care:
-* [Visão Geral do Projeto](https://aistudio.google.com/app/VisaoGeral.md)
+* [Visão Geral do Projeto](https://github.com/LuizFA/imersao_ai_aula_4/wiki/Visao-Geral-do-Projeto)
 * [Recursos e Funcionalidades](https://aistudio.google.com/app/Recursos.md)
 * [Tecnologias Utilizadas](https://aistudio.google.com/app/Tecnologias.md)
 * [Roadmap de Desenvolvimento](https://aistudio.google.com/app/Roadmap.md)
@@ -22,9 +22,9 @@ Suporte & Documentação:
 * [Documentação da API](https://aistudio.google.com/app/API.md)
 * [Relato de Bugs e Issues](https://aistudio.google.com/app/Bugs.md)
 
-Contribuindo
+## Contribuindo
 * ParentAI Care é um projeto de código aberto e encorajamos a contribuição da comunidade. Se você deseja contribuir com o projeto, confira nosso [Guia de Contribuição](https://aistudio.google.com/app/Contribuicao.md).
 
-Junte-se a nós!
+## Junte-se a nós!
 Juntos, podemos construir o melhor aplicativo para pais de primeira viagem do mundo! 💖
 [Acesse o Repositório GitHub do ParentAI Care](https://aistudio.google.com/app/link-do-repositorio-github)
