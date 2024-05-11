@@ -1,5 +1,3 @@
-# Visão Geral do Projeto: ParentAI Care
-
 O ParentAI Care é um aplicativo inovador que se propõe a ser o copiloto ideal para pais e mães de primeira viagem, guiando-os através da desafiadora jornada da paternidade com o auxílio da Inteligência Artificial.
 
 ## Inspirado por desafios reais:
